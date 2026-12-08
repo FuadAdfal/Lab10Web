@@ -65,7 +65,7 @@ Lab10Web/
 └── screenshot/
 ```
 
-<img src="screenshot/hasil1.png">  
+<img src="screenshot/Screenshot 2026-12-08 205644.png">  
 
 ## Perubahan pada Base Project
 
