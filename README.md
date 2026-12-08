@@ -1,8 +1,8 @@
 # Praktikum 11: Autentikasi dan Manajemen Sesi PHP - Lab10Web
 
-Nama : Raihan Arrasyid Monadika  
-NIM : 312510206  
-Kelas : I251B  
+Nama : Fuad Muhammad Adfal
+NIM : 312510262
+Kelas : I251A
 Program Studi : S1 Teknik Informatika  
 Mata Kuliah : Pemrograman Web
 
