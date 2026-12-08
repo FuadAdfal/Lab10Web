@@ -7,9 +7,9 @@
     <title>Lab 10 - Data Barang</title>
 </head>
 <body>
-<div class="container">
-    <header>
-        <h1>Aplikasi Data Barang - Praktikum 10</h1>
-        <?php include __DIR__ . "/sidebar.php"; ?>
-    </header>
-    <main></main>
+    <div class="container">
+        <header>
+            <h1>Aplikasi Data Barang - Praktikum 10</h1>
+            <?php include __DIR__ . "/sidebar.php"; ?>
+        </header>
+        <main>

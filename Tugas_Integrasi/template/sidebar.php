@@ -1,5 +1,11 @@
 <nav>
-    <a href="/lab10_php_oop/tugas_integrasi/dashboard">Dashboard</a>
-    <a href="/lab10_php_oop/tugas_integrasi/user/list">Data Barang</a>
-    <a href="/lab10_php_oop/tugas_integrasi/user/add">Tambah Barang</a>
+    <?php if (Auth::check()): ?>
+        <a href="/Lab10Web/dashboard/index">Dashboard</a>
+        <a href="/Lab10Web/artikel/index">Daftar Artikel</a>
+        <a href="/Lab10Web/artikel/tambah">Tambah Artikel</a>
+        <a href="/Lab10Web/auth/logout">Logout</a>
+    <?php else: ?>
+        <a href="/Lab10Web/auth/login">Login</a>
+        <a href="/Lab10Web/auth/register">Registrasi</a>
+    <?php endif; ?>
 </nav>
